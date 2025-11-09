@@ -2,6 +2,8 @@ import pandas as pd
 from telegram.ext import Updater, CommandHandler
 from apscheduler.schedulers.background import BackgroundScheduler
 from pytz import timezone
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning, module="openpyxl")
 EXCEL_FILE = "deliveries.xlsx"
 
 # Memory stores
